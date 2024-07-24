@@ -1,0 +1,4 @@
+# Student and teacher device connection solution:
+## We need the student device to be able to ping the teacher whenever there is an issue detected, but how can we do so without making a server each device ## connects to? 
+
+### Proposed Solution: The teacher device listens on any default open port and creates a qr code which each student device can scan to be on the same port ### for sending messages. Typically, each classroom has its own router, though if there still aren't any open ports, the teacher will be directed to ask ### the school's IT team to configure the router to have an open port dedicated for this application. 
