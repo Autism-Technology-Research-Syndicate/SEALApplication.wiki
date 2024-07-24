@@ -2,4 +2,4 @@
 
 “sequence”: sequence. An integer that contains the sequence numbers.
 
-For this format, when the gpt asks the user to enter in their file name, 
+For this format, when the gpt asks the user to enter in their file name, the program will return the format so that the data can be put into the database.
