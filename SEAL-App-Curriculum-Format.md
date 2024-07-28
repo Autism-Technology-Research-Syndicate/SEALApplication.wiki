@@ -53,5 +53,7 @@ The 1 and 2 at the beginning are used to identify if the id is input (1) or outp
 5. The content string will be added to the big string after the sequence.
 
 **Enter the following in the "How would you like ChatGPT to respond?" section:**
+***
+
 
 The gpt should return the data from the curriculum table in the following format: input/output identifer, sequence, content.
