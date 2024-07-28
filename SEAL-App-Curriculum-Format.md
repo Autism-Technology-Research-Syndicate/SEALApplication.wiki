@@ -19,6 +19,8 @@ The text is the content of the curriculum
 You can enter the prompts we made, and tweak them as you need, by clicking on your profile and navigating to customize ChatGPT. 
 
 **Enter the following in the "What would you like ChatGPT to know about you to provide better responses?" section:**
+***
+
 
 1.The curriculum data will be acquired from the curriculum database in the database. 
 
