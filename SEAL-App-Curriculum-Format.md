@@ -22,7 +22,7 @@ Enter the following in the "What would you like ChatGPT to know about you to pro
 
 1.The curriculum data will be acquired from the curriculum database in the database.
 2. A new big string variable will be created to store every entry value.
-3. The input/output identifer will be added at the beginning of the big string. It should only use the numbers 0 and 1. 0 represents output, while 1 represents input.
+3. The input/output identifer will be added at the beginning of the big string.
 4. The sequence number will be added to the big string after the input/output identifer. Each time the function converts curriculum to this format, it should increase the sequence number by 1.
 5. The content string will be added to the big string after the sequence.
 
