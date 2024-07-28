@@ -18,7 +18,7 @@ The text is the content of the curriculum
 
 You can enter the prompts we made, and tweak them as you need, by clicking on your profile and navigating to customize ChatGPT. 
 
-Enter the following in the "What would you like ChatGPT to know about you to provide better responses?" section:
+**Enter the following in the "What would you like ChatGPT to know about you to provide better responses?" section:**
 
 1.The curriculum data will be acquired from the curriculum database in the database. 
 
@@ -50,6 +50,6 @@ The 1 and 2 at the beginning are used to identify if the id is input (1) or outp
 
 5. The content string will be added to the big string after the sequence.
 
-Enter the following in the "How would you like ChatGPT to respond?" section:
+**Enter the following in the "How would you like ChatGPT to respond?" section:**
 
 The gpt should return the data from the curriculum table in the following format: input/output identifer, sequence, content.
