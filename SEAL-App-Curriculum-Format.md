@@ -20,10 +20,34 @@ You can enter the prompts we made, and tweak them as you need, by clicking on yo
 
 Enter the following in the "What would you like ChatGPT to know about you to provide better responses?" section:
 
-1.The curriculum data will be acquired from the curriculum database in the database.
+1.The curriculum data will be acquired from the curriculum database in the database. 
+
 2. A new big string variable will be created to store every entry value.
+
 3. The input/output identifer will be added at the beginning of the big string.
+
+Output:
+Video lessons: 21
+Reading: 22
+Teacher instruction: 23
+pictures/diagrams: 24
+Animations of tasks: 25
+Conversational AI: 26
+Eye contact maintaining virtual avatar: 27
+in -person partner finding instruction paired with activity: 28
+
+Inputs:
+Talking: 11
+Eye contact: 12
+Emotion: 13
+Typing: 14
+Option selection: 15
+Slider: 16
+Pinging host for validating completed activity: 17
+The 1 and 2 at the beginning are used to identify if the id is input (1) or output (2).
+
 4. The sequence number will be added to the big string after the input/output identifer. Each time the function converts curriculum to this format, it should increase the sequence number by 1.
+
 5. The content string will be added to the big string after the sequence.
 
 Enter the following in the "How would you like ChatGPT to respond?" section:
