@@ -14,7 +14,12 @@ The 00 is the sequence in the curriculum in which it fits
 
 The text is the content of the curriculum
 
-## Prompt
+## Curriculum GUI
+To make the process of formatting curriculum easier, we have another application to simplify the process: https://github.com/Autism-Technology-Research-Syndicate/Curriculum-Formatter
+
+A future implementation for this project is automating sending new curriculum to all connected devices through the teacher app (https://github.com/PrranitArora/SEALApplication-TeacherApp) itself.
+
+## Prompt (TBD)
 
 You can enter the prompts we made, and tweak them as you need, by clicking on your profile and navigating to customize ChatGPT. 
 
