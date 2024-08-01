@@ -5,12 +5,12 @@ When taking preexisting curriculum and inputting it into our application, we nee
 So, the solution we came up with is using gpt to format the curriculum using the structure given below per input/output type we need. 
 
 
-"50This is an example long form text output"
+"0500This is an example long form text output"
 
 
 The five is the identifier for input/output type
 
-The 0 is the sequence in the curriculum in which it fits
+The 00 is the sequence in the curriculum in which it fits
 
 The text is the content of the curriculum
 
