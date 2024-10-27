@@ -28,13 +28,15 @@ Mac/Linux: https://github.com/jenv/jenv
    java menu.java
 
 3. The program should create a window like this.
-![Screenshot 2024-10-27 123557](https://github.com/user-attachments/assets/3fa23a52-1c65-4821-9bad-0b996f8d5557)
 
 4. Press the settings button to see the hot keys inputs are and make edits to the settings to suit your preferences. Once you have made your edits, be sure to press the save button to save your changes. **Make sure none of the key settings are the same.**
-![Screenshot 2024-10-27 124520](https://github.com/user-attachments/assets/9f6ffb39-59ba-4131-8a7e-636430dc1229)
 
 
-5. Press the home button on the settings page to return back to the main page.
+5. Press the home button on the settings page to return back to the main page. Before creating the curriculum format, make sure to not press outside of the program window so that the program can run as intended. If you do, then you will have to close out and reopen the program using step 2.
 
-6. To create a curriculum format,
+6. To create a curriculum format, you first choose what curriculum your problem will be part of by pressing one of the options with your mouse or pressing one of the keys that are set up in the settings page.
+
+7. Next, enter in the sequence number. Be sure to enter in a number between 0-99. The program will not accept any numbers greater than 99.
+
+8. Enter in the content the question you plan on giving to the student. If you have chosen the multiple choice option, then use the content 
 
