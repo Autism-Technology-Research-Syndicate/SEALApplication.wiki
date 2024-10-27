@@ -30,3 +30,7 @@ Mac/Linux: https://github.com/jenv/jenv
 3. The program should create a window like this.
 ![Screenshot 2024-10-27 123557](https://github.com/user-attachments/assets/3fa23a52-1c65-4821-9bad-0b996f8d5557)
 
+4. Press the settings button to see the hot keys inputs are and make edits to the settings to suit your preferences. **Make sure none of the key settings are same.**
+
+5. 
+
