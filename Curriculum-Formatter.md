@@ -39,9 +39,14 @@ Mac/Linux: https://github.com/jenv/jenv
 
 6. To create a curriculum format, you first choose what curriculum your problem will be part of by pressing one of the options with your mouse or pressing one of the keys that are set up in the settings page.
 
-7. Next, enter in the sequence number. Be sure to enter in a number between 0-99. The program will not accept any numbers greater than 99. You can also leave this blank and let the program automatically input the sequence number.
+7. Next, enter in the sequence number. Be sure to enter in a number between 0-99. The program will not accept any numbers greater than 99. You can also leave this blank and let the program automatically input the sequence number if you want.
 
 8. Enter in the content the question you plan on giving to the student. If you have chosen the multiple choice option, then enter in your question in the question text box, and then enter in your muliple choice answers in the following 4 text boxes. The text box that is colored turquoise is where you put the correct answer.
 ![Screenshot 2024-10-27 131030](https://github.com/user-attachments/assets/7c7b6921-a53c-4a8c-870e-9ee43c12a28b)
 
 9. Once you have filled these out, you can press the enter button or key assigned to the enter function to create the format.
+
+10. To view the content, press the View Content button. That will take you to a new page where the formats are listed in order by sequence number, and are translated to help the user better understand what each format stands for. Once you are done, press the home button to return back to the home page.
+![Screenshot 2024-10-27 131844](https://github.com/user-attachments/assets/894d8753-3d9e-4c85-bc81-e110bceb9217)
+
+11. To see the formats in their original versions, you can open the export.txt file.
