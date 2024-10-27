@@ -30,7 +30,11 @@ Mac/Linux: https://github.com/jenv/jenv
 3. The program should create a window like this.
 ![Screenshot 2024-10-27 123557](https://github.com/user-attachments/assets/3fa23a52-1c65-4821-9bad-0b996f8d5557)
 
-4. Press the settings button to see the hot keys inputs are and make edits to the settings to suit your preferences. **Make sure none of the key settings are same.**
+4. Press the settings button to see the hot keys inputs are and make edits to the settings to suit your preferences. Once you have made your edits, be sure to press the save button to save your changes. **Make sure none of the key settings are the same.**
+![Screenshot 2024-10-27 124520](https://github.com/user-attachments/assets/9f6ffb39-59ba-4131-8a7e-636430dc1229)
 
-5. 
+
+5. Press the home button on the settings page to return back to the main page.
+
+6. To create a curriculum format,
 
