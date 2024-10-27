@@ -28,15 +28,20 @@ Mac/Linux: https://github.com/jenv/jenv
    java menu.java
 
 3. The program should create a window like this.
+![Screenshot 2024-10-27 130817](https://github.com/user-attachments/assets/33c5b6c4-0976-42ff-8d71-c45a99132414)
 
-4. Press the settings button to see the hot keys inputs are and make edits to the settings to suit your preferences. Once you have made your edits, be sure to press the save button to save your changes. **Make sure none of the key settings are the same.**
+
+4. Press the settings button to pull up the settings page. You can see what the hot keys inputs are and make edits to the settings to suit your preferences. Once you have made your edits, be sure to press the save button to save your changes. **Make sure none of the key settings are the same.**
+![Screenshot 2024-10-27 130832](https://github.com/user-attachments/assets/fc66a83f-7937-433b-b5d9-26ff630d5b7c)
 
 
 5. Press the home button on the settings page to return back to the main page. Before creating the curriculum format, make sure to not press outside of the program window so that the program can run as intended. If you do, then you will have to close out and reopen the program using step 2.
 
 6. To create a curriculum format, you first choose what curriculum your problem will be part of by pressing one of the options with your mouse or pressing one of the keys that are set up in the settings page.
 
-7. Next, enter in the sequence number. Be sure to enter in a number between 0-99. The program will not accept any numbers greater than 99.
+7. Next, enter in the sequence number. Be sure to enter in a number between 0-99. The program will not accept any numbers greater than 99. You can also leave this blank and let the program automatically input the sequence number.
 
-8. Enter in the content the question you plan on giving to the student. If you have chosen the multiple choice option, then use the content 
+8. Enter in the content the question you plan on giving to the student. If you have chosen the multiple choice option, then enter in your question in the question text box, and then enter in your muliple choice answers in the following 4 text boxes. The text box that is colored turquoise is where you put the correct answer.
+![Screenshot 2024-10-27 131030](https://github.com/user-attachments/assets/7c7b6921-a53c-4a8c-870e-9ee43c12a28b)
 
+9. Once you have filled these out, you can press the enter button or key assigned to the enter function to create the format.
